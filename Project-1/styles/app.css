@@ -546,11 +546,18 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 @media only screen and (max-width: 1200px) {
   .container {
     max-width: 960px;
+  }
+  .portfolio__item {
+    flex-basis: 28rem;
+  }
+  .newsletter__text {
+    max-width: 28rem;
   }
 }
 
@@ -560,6 +567,15 @@ body {
   }
   .header__link {
     display: none;
+  }
+  .portfolio__item {
+    flex-basis: 20rem;
+  }
+  .companies {
+    justify-content: center;
+  }
+  .newsletter__text {
+    max-width: 20rem;
   }
 }
 
@@ -606,6 +622,20 @@ body {
   }
   .header-content__link {
     margin-bottom: 1rem;
+  }
+  .portfolio__item {
+    flex-basis: 100%;
+  }
+  .newsletter__wrapper {
+    flex-direction: column;
+  }
+  .newsletter__email {
+    flex-basis: auto;
+    width: 100%;
+  }
+  .newsletter__text {
+    max-width: 100%;
+    margin-bottom: 2rem;
   }
 }
 
